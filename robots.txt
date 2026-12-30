@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luxurynights36-beep.github.io/luxury-nights-guest-house/sitemap.xml
